@@ -1,0 +1,15 @@
+{
+  "_comment": "Copy to pipeline/sources.json (gitignored) and add your target companies & boards.",
+  "ashby": [
+    { "company": "TBC-Company-A", "slug": "tbc-company-a", "sector": "TBC" }
+  ],
+  "greenhouse": [
+    { "company": "TBC-Company-B", "slug": "tbc-company-b", "sector": "TBC" }
+  ],
+  "lever": [
+    { "company": "TBC-Company-C", "slug": "tbc-company-c", "sector": "TBC" }
+  ],
+  "workable": [],
+  "rss": [],
+  "json_feeds": []
+}

@@ -1,0 +1,25 @@
+# Secrets & personal configuration
+.env
+settings.md
+
+# Personal profile data (keep *.example.md templates tracked)
+profile/*.md
+!profile/*.example.md
+
+# Generated job applications & personal PDFs
+applications/
+
+# Personal pipeline state & custom board lists
+pipeline/seen-jobs.md
+pipeline/sources.json
+pipeline/job-boards.md
+pipeline/last-run.json
+pipeline/fetched-jobs.json
+pipeline/gmail-updates.json
+pipeline/*.log
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
